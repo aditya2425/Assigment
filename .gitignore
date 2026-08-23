@@ -1,0 +1,22 @@
+# Secrets - never commit
+.env
+.env.*
+!.env.example
+
+# Local tooling config, not part of the project
+.claude/
+.vscode/
+.idea/
+
+# Python / notebook noise
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Verification artefact produced by `jupyter nbconvert --execute`
+executed_check.ipynb
+
+# The HCL assignment PDF is not redistributed in this repo
+*.pdf

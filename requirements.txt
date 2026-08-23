@@ -1,0 +1,29 @@
+# Travel Reimbursement Approval Agent
+# Python 3.11+ (developed and verified on 3.14.3)
+#
+#   pip install -r requirements.txt
+
+# Agent framework + LLM client (one client drives every OpenAI-compatible provider)
+langchain>=1.3
+langchain-core>=1.6
+langchain-openai>=1.1
+langgraph>=1.2
+
+# Policy retrieval - keyword index only, no embeddings, no vector store
+llama-index-core>=0.14
+
+# Schema / validation
+pydantic>=2.10
+
+# Config
+python-dotenv>=1.0
+tenacity>=9.0
+
+# Dashboard + UI
+pandas>=2.2
+matplotlib>=3.9
+ipywidgets>=8.1
+
+# Notebook runtime
+jupyterlab>=4.0
+nbconvert>=7.0
