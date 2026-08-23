@@ -1,6 +1,6 @@
 # Travel Reimbursement Approval Agent
 
-GenAI Developer assignment — HCLTech.
+GenAI Developer assignment
 
 An agent that reviews an employee travel reimbursement claim against a written
 policy and returns a structured decision: `APPROVE`, `PARTIAL_APPROVE`,
